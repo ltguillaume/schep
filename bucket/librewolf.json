@@ -1,17 +1,17 @@
 {
     "##": "ltguillaume/schep",
-    "version": "161.0.1-1",
+    "version": "162.0-1",
     "description": "A fork of Firefox, focused on privacy, security and freedom. This variant does not use the portable launcher and makes sure the Scoop profile is used by default.",
     "homepage": "https://librewolf.net",
     "license": "MPL-2.0",
     "notes": "After installation, the profile manager will be run to choose the right default profile.",
     "architecture": {
         "64bit": {
-            "url": "https://dl.librewolf.net/librewolf/161.0.1-1/librewolf-161.0.1-1-windows-x86_64-portable.zip",
-            "hash": "ce829b951a0852af7f8697944ab3180b184309822c7c6dde3359463bb0d8a845"
+            "url": "https://dl.librewolf.net/librewolf/162.0-1/librewolf-162.0-1-windows-x86_64-portable.zip",
+            "hash": "d0023decbeeec9fa594f73a6ddbf396f5c2f66a07ffb42c3dfe8e5edb0a215f4"
         }
     },
-    "extract_dir": "librewolf-161.0.1-1\\LibreWolf",
+    "extract_dir": "librewolf-162.0-1\\LibreWolf",
     "post_install": [
         "$Addition = \"$persist_dir\\addition\"",
         "if (Test-Path $Addition) {",
